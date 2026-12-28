@@ -9,7 +9,7 @@ Backend qui gère les APIs des utilisateurs de la bibliothèque et les CRUD des 
 
 ## Pré-requis pour le bon fonctionnement du service :
 
-    -> JDK 21
+    -> JDK 25
     -> Docker
     -> Docker Compose
     -> Maven 3.9.3 (https://archive.apache.org/dist/maven/maven-3/3.9.3/binaries/) ou plus
@@ -37,7 +37,7 @@ Les traces logs devraient ressemblées à ceci :
 
 :: Spring Boot ::                (v3.5.5)
 
-[etudiant-backend] [           main] c.o.etudiant.EtudiantBackendApplication  : Starting EtudiantBackendApplication using Java 21.0.3 with PID 6964
+[etudiant-backend] [           main] c.o.etudiant.EtudiantBackendApplication  : Starting EtudiantBackendApplication using Java 25 with PID 6964
 [etudiant-backend] [           main] c.o.etudiant.EtudiantBackendApplication  : No active profile set, falling back to 1 default profile: "default"
 [etudiant-backend] [           main] .s.b.d.c.l.DockerComposeLifecycleManager : Using Docker Compose file ******etudiant-backend\compose.yaml*****
 [etudiant-backend] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container etudiant-backend-mysql-1  Created
